@@ -1,0 +1,7 @@
+[published.mainnet]
+chain-id = "35834a8a"
+published-at = "0xf42154fb8cbc8d76644833d4915155071346723e68f40064471674ebbf3cb929"
+original-id = "0xf42154fb8cbc8d76644833d4915155071346723e68f40064471674ebbf3cb929"
+version = 1
+toolchain-version = "1.86.1"
+build-config = { flavor = "sui", edition = "2024" }
